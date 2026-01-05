@@ -1,0 +1,117 @@
+/**
+ * Vue Accessibility Plugin - Global Styles
+ * 
+ * These styles are applied globally when accessibility features are enabled.
+ */
+
+/* High Contrast Mode */
+.a11y-high-contrast,
+.a11y-high-contrast * {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.a11y-high-contrast a {
+  color: #ffff00 !important;
+}
+
+.a11y-high-contrast a:hover {
+  color: #00ffff !important;
+}
+
+.a11y-high-contrast img {
+  filter: grayscale(100%) contrast(120%);
+}
+
+.a11y-high-contrast button,
+.a11y-high-contrast input,
+.a11y-high-contrast select,
+.a11y-high-contrast textarea {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+}
+
+/* Text Only Mode */
+.a11y-text-only {
+  background-image: none !important;
+}
+
+.a11y-text-only * {
+  background-image: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.a11y-text-only
+  img:not(.a11y-toolbar__item-icon img):not([role="presentation"]) {
+  display: none !important;
+}
+
+.a11y-text-only video,
+.a11y-text-only iframe,
+.a11y-text-only canvas,
+.a11y-text-only svg:not(.a11y-toolbar svg) {
+  display: none !important;
+}
+
+.a11y-text-only a {
+  text-decoration: underline !important;
+}
+
+/* Large Cursor Mode */
+.a11y-large-cursor,
+.a11y-large-cursor * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M4,0 L4,24 L9.5,18.5 L14,28 L18,26 L13.5,16 L20,16 Z' fill='%23000' stroke='%23fff' stroke-width='1'/%3E%3C/svg%3E")
+      0 0,
+    auto !important;
+}
+
+/* Focus visibility enhancement */
+.a11y-high-contrast *:focus {
+  outline: 3px solid #ffff00 !important;
+  outline-offset: 2px !important;
+}
+
+/* Skip link for keyboard navigation */
+.a11y-skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--a11y-primary-color, #1677ff);
+  color: #ffffff;
+  padding: 8px 16px;
+  z-index: 100000;
+  transition: top 0.3s;
+}
+
+.a11y-skip-link:focus {
+  top: 0;
+}
+
+/* Screen reader only content */
+.a11y-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Ensure toolbar elements are not affected by high contrast / text only */
+#a11y-toolbar,
+#a11y-toolbar *,
+.a11y-toolbar,
+.a11y-toolbar *,
+.a11y-trigger,
+.a11y-reading-guide,
+.a11y-large-tooltip {
+  all: revert;
+}

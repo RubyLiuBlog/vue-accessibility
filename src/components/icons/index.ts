@@ -1,0 +1,16 @@
+export { default as IconZoomIn } from "./IconZoomIn.vue";
+export { default as IconZoomOut } from "./IconZoomOut.vue";
+export { default as IconHome } from "./IconHome.vue";
+export { default as IconHighContrast } from "./IconHighContrast.vue";
+export { default as IconLargeCursor } from "./IconLargeCursor.vue";
+export { default as IconReadingGuide } from "./IconReadingGuide.vue";
+export { default as IconTextOnly } from "./IconTextOnly.vue";
+export { default as IconLargeTooltip } from "./IconLargeTooltip.vue";
+export { default as IconVolume } from "./IconVolume.vue";
+export { default as IconMute } from "./IconMute.vue";
+export { default as IconPointReading } from "./IconPointReading.vue";
+export { default as IconContinuousReading } from "./IconContinuousReading.vue";
+export { default as IconSpeechRate } from "./IconSpeechRate.vue";
+export { default as IconReset } from "./IconReset.vue";
+export { default as IconHelp } from "./IconHelp.vue";
+export { default as IconClose } from "./IconClose.vue";

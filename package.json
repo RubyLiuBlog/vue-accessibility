@@ -1,0 +1,48 @@
+{
+  "name": "vue-accessibility-plugin",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Vue 3 accessibility plugin providing visual aids, speech synthesis, and navigation features",
+  "keywords": [
+    "vue",
+    "vue3",
+    "accessibility",
+    "a11y",
+    "plugin",
+    "wcag"
+  ],
+  "author": "Ruby Liu <liulubingjava@163.com.com>",
+  "license": "MIT",
+  "main": "./dist/vue-accessibility-plugin.umd.js",
+  "module": "./dist/vue-accessibility-plugin.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/vue-accessibility-plugin.es.js",
+      "require": "./dist/vue-accessibility-plugin.umd.js"
+    },
+    "./style.css": "./dist/vue-accessibility-plugin.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vue": "^3.5.24",
+    "vue-tsc": "^3.1.4"
+  }
+}
